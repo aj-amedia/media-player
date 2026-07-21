@@ -1,0 +1,47 @@
+/* static/css/app.css */
+
+:root {
+    --background: #000;
+    --surface: #111;
+    --surface-light: #181818;
+
+    --text: #fff;
+    --muted: #aaa;
+    --accent: #00ffff;
+
+    --font-family: Arial, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    background: var(--background);
+    color: var(--text);
+    font-family: var(--font-family);
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+main {
+    min-height: 100%;
+}

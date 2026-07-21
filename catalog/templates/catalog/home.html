@@ -1,0 +1,82 @@
+{% extends "catalog/base.html" %}
+
+
+{% block title %}
+Home
+{% endblock title %}
+
+
+{% block catalog_content %}
+
+<section class="hero">
+
+    <h1>
+        Welcome back
+    </h1>
+
+    <p>
+        Continue listening
+    </p>
+
+</section>
+
+
+<section class="music-section">
+
+    <h2>
+        Recently Played
+    </h2>
+
+
+    <div class="track-list">
+
+        {% for track in recently_played %}
+
+        <div class="track-card">
+
+            <div>
+                {{ track.track_number }}
+            </div>
+
+            <div>
+                {{ track.title }}
+            </div>
+
+            <div>
+                {{ track.duration }}s
+            </div>
+
+        </div>
+
+        {% endfor %}
+
+    </div>
+
+</section>
+
+
+<section class="music-section">
+
+    <h2>
+        Suggested Tracks
+    </h2>
+
+
+    <div class="track-list">
+
+        {% for track in tracks %}
+
+        <div class="track-card">
+
+            {{ track.title }}
+
+        </div>
+
+        {% endfor %}
+
+    </div>
+
+</section>
+
+
+{% endblock catalog_content %}
